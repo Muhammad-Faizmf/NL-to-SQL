@@ -1,0 +1,11 @@
+# API keys and environment configuration
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system metadata
+.DS_Store
